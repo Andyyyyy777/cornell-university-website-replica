@@ -49,7 +49,7 @@ function initNews() {
     var prev = document.getElementById('newsPrev');
     var next = document.getElementById('newsNext');
 
-    if (!row) return;
+    if (!row || !prev || !next) return;
 
     var scrollAmount = 340;
 

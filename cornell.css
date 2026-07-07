@@ -170,6 +170,10 @@ img { max-width: 100%; display: block; }
     height: 100vh;
     min-height: 600px;
     overflow: hidden;
+    background-color: var(--dark-blue-2);
+    background-image: url('https://tech.cornell.edu/wp-content/uploads/2018/06/TECH_20170717_002_1440_1080_s_c1-1440x1080.jpg');
+    background-size: cover;
+    background-position: center;
 }
 
 .hero-video {
